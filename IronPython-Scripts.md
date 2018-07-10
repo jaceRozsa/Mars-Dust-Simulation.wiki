@@ -1,0 +1,2 @@
+# Intro
+This page explains some of the details of the IronPython Scripts that are used to generate all the projects that will be simulated. Since we aren't sure how to simulate movement in Maxwell, our plan is to simulate different 'frames' of the particle position. We have created a python script that can generate any number of Maxwell projects each with a unique name and particle position. 
